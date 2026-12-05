@@ -2,6 +2,8 @@
 
 Dillər: [English](../README.md) · [Українська](README.ua.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Қазақша](README.kk.md) · [Azərbaycanca](README.az.md) · [Oʻzbekcha](README.uz.md) · [Тоҷикӣ](README.tg.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [Кыргызча](README.ky.md) · [Русский](README.ru.md)
 
+📢 Xəbərlər və yeniliklər: [t.me/xiaodroidlink](https://t.me/xiaodroidlink)
+
 XiaoDroidLink Android telefonunu CarLink vasitəsilə Xiaomi YU7 ekranına qoşur: saat, hava, musiqi, xəritə və mesajlarla panel, avtomobildə toxunuşla idarə olunan telefon ekranı, naviqasiya və sizin dilinizdə avtomobil assistenti.
 
 **CarLink (ICCOA) olan avtomobillərlə işləyir.** İstifadəçilər Xiaomi (YU7, SU7), Toyota (RAV4, Camry 80, bZ3X), Nissan (X-Trail T32), Haval (Xiaolong Max), Deepal (S05), GAC (Aion Y Plus), Wuling (Starlight 730), Geely (Xingyue L), Changan (Nevo Q05), Lynk & Co (06, 08, 10) və Jetta (VS8) ilə işlədiyini artıq təsdiqləyib. CarLink olan başqa avtomobil? Sınayın və tətbiqdən hesabat göndərin — həll edəcəyik.

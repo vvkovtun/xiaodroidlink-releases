@@ -2,6 +2,8 @@
 
 ენები: [English](../README.md) · [Українська](README.ua.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Қазақша](README.kk.md) · [Azərbaycanca](README.az.md) · [Oʻzbekcha](README.uz.md) · [Тоҷикӣ](README.tg.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [Кыргызча](README.ky.md) · [Русский](README.ru.md)
 
+📢 სიახლეები და განახლებები: [t.me/xiaodroidlink](https://t.me/xiaodroidlink)
+
 XiaoDroidLink Android ტელეფონს CarLink-ით Xiaomi YU7-ის ეკრანს უკავშირებს: პანელი საათით, ამინდით, მუსიკით, რუკითა და შეტყობინებებით, ტელეფონის ეკრანი მანქანაში შეხებით მართვით, ნავიგაცია და მანქანის ასისტენტი თქვენს ენაზე.
 
 **მუშაობს CarLink-ის (ICCOA) მქონე მანქანებთან.** მომხმარებლებმა უკვე დაადასტურეს მუშაობა Xiaomi (YU7, SU7), Toyota (RAV4, Camry 80, bZ3X), Nissan (X-Trail T32), Haval (Xiaolong Max), Deepal (S05), GAC (Aion Y Plus), Wuling (Starlight 730), Geely (Xingyue L), Changan (Nevo Q05), Lynk & Co (06, 08, 10) და Jetta (VS8) მანქანებზე. სხვა მანქანა CarLink-ით? სცადეთ და გამოგზავნეთ ანგარიში აპიდან — მოვაგვარებთ.

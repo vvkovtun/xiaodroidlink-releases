@@ -2,6 +2,8 @@
 
 语言：[English](../README.md) · [Українська](README.ua.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Қазақша](README.kk.md) · [Azərbaycanca](README.az.md) · [Oʻzbekcha](README.uz.md) · [Тоҷикӣ](README.tg.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [Кыргызча](README.ky.md) · [Русский](README.ru.md)
 
+📢 新闻与更新: [t.me/xiaodroidlink](https://t.me/xiaodroidlink)
+
 XiaoDroidLink 可以通过 CarLink 将 Android 手机连接到小米 YU7 车机屏幕。它可以在车机上显示仪表盘或手机屏幕，控制音乐，打开选定应用，把车机触摸操作传回手机，并通过屏幕投射显示 Google Maps。
 
 **适用于支持 CarLink（ICCOA）的汽车。** 用户已确认可用于小米（YU7、SU7）、丰田（RAV4、凯美瑞 80、铂智3X）、日产（奇骏 T32）、哈弗（枭龙MAX）、深蓝（S05）、广汽（埃安Y Plus）、五菱（星光730）、吉利（星越L）、长安（启源 Q05）、领克（06、08、10）和捷达（VS8）。其他支持 CarLink 的汽车？请试用并在应用内发送报告，我们会解决。

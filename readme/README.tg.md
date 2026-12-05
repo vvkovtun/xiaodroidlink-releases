@@ -2,6 +2,8 @@
 
 Забонҳо: [English](../README.md) · [Українська](README.ua.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Polski](README.pl.md) · [Қазақша](README.kk.md) · [Azərbaycanca](README.az.md) · [Oʻzbekcha](README.uz.md) · [Тоҷикӣ](README.tg.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [Кыргызча](README.ky.md) · [Русский](README.ru.md)
 
+📢 Хабарҳо ва навсозиҳо: [t.me/xiaodroidlink](https://t.me/xiaodroidlink)
+
 XiaoDroidLink телефони Android-ро тавассути CarLink ба экрани Xiaomi YU7 пайваст мекунад: панел бо соат, обу ҳаво, мусиқӣ, харита ва паёмҳо, экрани телефон дар мошин бо идоракунии ламсӣ, навигатсия ва ёрдамчии мошин бо забони шумо.
 
 **Бо мошинҳои дорои CarLink (ICCOA) кор мекунад.** Корбарон аллакай кори онро бо мошинҳои Xiaomi (YU7, SU7), Toyota (RAV4, Camry 80, bZ3X), Nissan (X-Trail T32), Haval (Xiaolong Max), Deepal (S05), GAC (Aion Y Plus), Wuling (Starlight 730), Geely (Xingyue L), Changan (Nevo Q05), Lynk & Co (06, 08, 10) ва Jetta (VS8) тасдиқ кардаанд. Мошини дигар бо CarLink? Санҷед ва аз барнома ҳисобот фиристед — ҳал мекунем.
