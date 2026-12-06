@@ -6,7 +6,7 @@ Sprachen: [English](../README.md) · [Українська](README.ua.md) · [�
 
 XiaoDroidLink verbindet ein Android-Handy über CarLink mit dem Bildschirm des Xiaomi YU7: Dashboard mit Uhr, Wetter, Musik, Karte und Nachrichten, Handybildschirm im Auto mit Bedienung per Berührung, Navigation und der Autoassistent in deiner Sprache.
 
-**Funktioniert mit CarLink-Autos (ICCOA).** Nutzer haben bereits bestätigt, dass es mit Xiaomi (YU7, SU7), Toyota (RAV4, Camry 80, bZ3X), Nissan (X-Trail T32), Haval (Xiaolong Max), Deepal (S05), GAC (Aion Y Plus), Wuling (Starlight 730), Geely (Xingyue L), Changan (Nevo Q05), Lynk & Co (06, 08, 10) und Jetta (VS8) funktioniert. Ein anderes Auto mit CarLink? Ausprobieren und einen Bericht aus der App senden – wir kümmern uns darum.
+**Funktioniert mit CarLink-Autos (ICCOA).** Nutzer haben bereits bestätigt, dass es mit Xiaomi (YU7, SU7), Changan (Qiyuan Q07, Q05, A05, A06, Nevo Q05, UNI-Z, UNI-V, CS55 Plus, CS75 Plus, Eado, Eado Plus), Toyota (RAV4, Camry 80, bZ3X, Corolla, Corolla Cross, Highlander), Nissan (N7, X-Trail T32, Qashqai), Haval (Xiaolong Max, Big Dog 2, Kugou), Deepal (S05, S07), GAC (Aion Y Plus, Aion V, Aion i60), Geely (Xingyue L, Galaxy M7, Galaxy E5, Galaxy Starshine 7), Lynk & Co (06, 08, 10, 900, Z10), Wuling (Starlight 730), Dongfeng (eπ 007), Xiangwang (S7) und Jetta (VS8) funktioniert. Ein anderes Auto mit CarLink? Ausprobieren und einen Bericht aus der App senden – wir kümmern uns darum.
 
 Das ist eine unabhängige App, kein offizielles Produkt von Xiaomi, Samsung, ICCOA, Android Auto oder Google.
 

@@ -6,7 +6,7 @@ Tillar: [English](../README.md) · [Українська](README.ua.md) · [中�
 
 XiaoDroidLink Android telefonni CarLink orqali Xiaomi YU7 ekraniga ulaydi: soat, ob-havo, musiqa, xarita va xabarlar bilan panel, avtomobilda teginish bilan boshqariladigan telefon ekrani, navigatsiya va sizning tilingizda avtomobil yordamchisi.
 
-**CarLink (ICCOA) bor avtomobillar bilan ishlaydi.** Foydalanuvchilar Xiaomi (YU7, SU7), Toyota (RAV4, Camry 80, bZ3X), Nissan (X-Trail T32), Haval (Xiaolong Max), Deepal (S05), GAC (Aion Y Plus), Wuling (Starlight 730), Geely (Xingyue L), Changan (Nevo Q05), Lynk & Co (06, 08, 10) va Jetta (VS8) avtomobillarida ishlashini allaqachon tasdiqlashgan. CarLink bor boshqa avtomobil? Sinab ko'ring va ilovadan hisobot yuboring — hal qilamiz.
+**CarLink (ICCOA) bor avtomobillar bilan ishlaydi.** Foydalanuvchilar Xiaomi (YU7, SU7), Changan (Qiyuan Q07, Q05, A05, A06, Nevo Q05, UNI-Z, UNI-V, CS55 Plus, CS75 Plus, Eado, Eado Plus), Toyota (RAV4, Camry 80, bZ3X, Corolla, Corolla Cross, Highlander), Nissan (N7, X-Trail T32, Qashqai), Haval (Xiaolong Max, Big Dog 2, Kugou), Deepal (S05, S07), GAC (Aion Y Plus, Aion V, Aion i60), Geely (Xingyue L, Galaxy M7, Galaxy E5, Galaxy Starshine 7), Lynk & Co (06, 08, 10, 900, Z10), Wuling (Starlight 730), Dongfeng (eπ 007), Xiangwang (S7) va Jetta (VS8) avtomobillarida ishlashini allaqachon tasdiqlashgan. CarLink bor boshqa avtomobil? Sinab ko'ring va ilovadan hisobot yuboring — hal qilamiz.
 
 Bu mustaqil ilova, Xiaomi, Samsung, ICCOA, Android Auto yoki Google-ning rasmiy mahsuloti emas.
 
