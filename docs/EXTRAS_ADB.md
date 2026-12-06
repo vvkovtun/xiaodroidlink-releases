@@ -90,6 +90,7 @@ You can switch off the dark screen without a computer too: pull down the phone's
 | The "Allow USB debugging" window does not appear | Unplug and plug the cable in again, unlock the phone. |
 | "XiaoDroidLink is too old" | Update XiaoDroidLink in Google Play and run the helper again. |
 | "Partly done" on Xiaomi / Redmi / POCO | "USB debugging (Security settings)" is off. Sign in to the Mi account, insert a SIM card, turn the item on (step 1, items 5–6) and run again. |
+| Huawei: the car screen goes black, music plays | The dark screen darkens the picture in the car too. Run the helper and choose **3**. From XiaoDroidLink 9.08 the dark screen is not used on Huawei. |
 | "Did not work" | Send the text from the helper window via "Something not working? Send report" in the app. |
 
 The permissions stay after XiaoDroidLink updates and disappear only when it is uninstalled.

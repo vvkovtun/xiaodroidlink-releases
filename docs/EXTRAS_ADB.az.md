@@ -90,6 +90,7 @@ Qara ekranı kompütersiz də söndürmək olar: telefonun sürətli parametrlə
 | «USB sazlamaya icazə verilsin?» pəncərəsi çıxmır | Kabeli çıxarıb yenidən taxın, telefonun kilidini açın. |
 | «XiaoDroidLink köhnədir» | Google Play-də XiaoDroidLink-i yeniləyin və köməkçini yenidən işə salın. |
 | Xiaomi / Redmi / POCO-da «Qismən edildi» | «USB sazlama (Təhlükəsizlik parametrləri)» söndürülüb. Mi hesabına daxil olun, SIM kart taxın, bəndi yandırın (addım 1, bənd 5–6) və yenidən işə salın. |
+| Huawei: avtomobildə ekran qaradır, musiqi çalır | Qaraltma avtomobildəki görüntünü də qaraldır. Köməkçini işə salın və **3** seçin. XiaoDroidLink 9.08-dən Huawei-də qaraltma istifadə olunmur. |
 | «Alınmadı» | Köməkçi pəncərəsindəki mətni tətbiqdə «Nəsə işləmir? Hesabat göndər» vasitəsilə göndərin. |
 
 İcazələr XiaoDroidLink yeniləndikdən sonra da qalır və yalnız tətbiq silinəndə yox olur.
