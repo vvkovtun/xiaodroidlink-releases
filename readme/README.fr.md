@@ -6,7 +6,27 @@ Langues : [English](../README.md) · [Українська](README.ua.md) · [�
 
 XiaoDroidLink connecte un téléphone Android à l'écran Xiaomi YU7 via CarLink. L'application peut afficher un tableau de bord ou l'écran du téléphone dans la voiture, contrôler la musique, ouvrir les applications choisies, renvoyer les gestes tactiles de l'écran de la voiture vers le téléphone et utiliser Google Maps par diffusion d'écran.
 
-**Fonctionne avec les voitures CarLink (ICCOA).** Les utilisateurs ont déjà confirmé le fonctionnement avec Xiaomi (YU7, SU7), Changan (Qiyuan Q07, Q05, A05, A06, Nevo Q05, UNI-Z, UNI-V, CS55 Plus, CS75 Plus, Eado, Eado Plus), Toyota (RAV4, Camry 80, bZ3X, Corolla, Corolla Cross, Highlander, Frontlander), Nissan (N7, X-Trail T32, Qashqai), Haval (Xiaolong Max, Big Dog 2, Kugou), Deepal (S05, S07), GAC (Aion Y Plus, Aion V, Aion i60, Aion RT), Geely (Xingyue L, Starship 7, Galaxy M7, Galaxy E5, Galaxy A7, Galaxy Starshine 7), Lynk & Co (06, 08, 10, 900, Z10), Wuling (Starlight 730, Starlight 560), BYD (Sealion 05, Qin L), Denza (N9), MG (MG4), Tank (400), Dongfeng (eπ 007), Xiangwang (S7) et Jetta (VS8). Une autre voiture CarLink ? Essayez et envoyez un rapport depuis l'appli, nous nous en occuperons.
+**Fonctionne avec les voitures CarLink (ICCOA).** Les utilisateurs ont déjà confirmé le fonctionnement avec ces voitures :
+
+- **Changan** — Qiyuan Q07, Qiyuan Q05, Qiyuan A05, Qiyuan A06, Nevo Q05, UNI-Z, UNI-V, CS55 Plus, CS75 Plus, Eado, Eado Plus
+- **Xiaomi** — YU7, SU7
+- **Jetta** — VS8
+- **Toyota** — RAV4, Camry 80, bZ3X, Corolla, Corolla Cross, Highlander, Frontlander
+- **Nissan** — N7, X-Trail T32, Qashqai
+- **Geely** — Xingyue L, Starship 7, Galaxy M7, Galaxy E5, Galaxy A7, Galaxy Starshine 7
+- **Lynk & Co** — 06, 08, 10, 900, Z10
+- **Haval** — Xiaolong Max, Big Dog 2, Kugou
+- **GAC** — Aion Y Plus, Aion V, Aion i60, Aion RT
+- **Deepal** — S05, S07
+- **BYD** — Sealion 05, Qin L
+- **Wuling** — Starlight 730, Starlight 560
+- **MG** — MG4
+- **Denza** — N9
+- **Tank** — 400
+- **Dongfeng** — eπ 007
+- **Xiangwang** — S7
+
+Une autre voiture CarLink ? Essayez et envoyez un rapport depuis l'appli, nous nous en occuperons.
 
 Ce projet est indépendant. Ce n'est pas un produit officiel Xiaomi, Samsung, ICCOA, Android Auto ou Google.
 

@@ -6,7 +6,27 @@ Tillar: [English](../README.md) · [Українська](README.ua.md) · [中�
 
 XiaoDroidLink Android telefonni CarLink orqali Xiaomi YU7 ekraniga ulaydi: soat, ob-havo, musiqa, xarita va xabarlar bilan panel, avtomobilda teginish bilan boshqariladigan telefon ekrani, navigatsiya va sizning tilingizda avtomobil yordamchisi.
 
-**CarLink (ICCOA) bor avtomobillar bilan ishlaydi.** Foydalanuvchilar Xiaomi (YU7, SU7), Changan (Qiyuan Q07, Q05, A05, A06, Nevo Q05, UNI-Z, UNI-V, CS55 Plus, CS75 Plus, Eado, Eado Plus), Toyota (RAV4, Camry 80, bZ3X, Corolla, Corolla Cross, Highlander, Frontlander), Nissan (N7, X-Trail T32, Qashqai), Haval (Xiaolong Max, Big Dog 2, Kugou), Deepal (S05, S07), GAC (Aion Y Plus, Aion V, Aion i60, Aion RT), Geely (Xingyue L, Starship 7, Galaxy M7, Galaxy E5, Galaxy A7, Galaxy Starshine 7), Lynk & Co (06, 08, 10, 900, Z10), Wuling (Starlight 730, Starlight 560), BYD (Sealion 05, Qin L), Denza (N9), MG (MG4), Tank (400), Dongfeng (eπ 007), Xiangwang (S7) va Jetta (VS8) avtomobillarida ishlashini allaqachon tasdiqlashgan. CarLink bor boshqa avtomobil? Sinab ko'ring va ilovadan hisobot yuboring — hal qilamiz.
+**CarLink (ICCOA) bor avtomobillar bilan ishlaydi.** Foydalanuvchilar ushbu avtomobillarda ishlashini allaqachon tasdiqlashgan:
+
+- **Changan** — Qiyuan Q07, Qiyuan Q05, Qiyuan A05, Qiyuan A06, Nevo Q05, UNI-Z, UNI-V, CS55 Plus, CS75 Plus, Eado, Eado Plus
+- **Xiaomi** — YU7, SU7
+- **Jetta** — VS8
+- **Toyota** — RAV4, Camry 80, bZ3X, Corolla, Corolla Cross, Highlander, Frontlander
+- **Nissan** — N7, X-Trail T32, Qashqai
+- **Geely** — Xingyue L, Starship 7, Galaxy M7, Galaxy E5, Galaxy A7, Galaxy Starshine 7
+- **Lynk & Co** — 06, 08, 10, 900, Z10
+- **Haval** — Xiaolong Max, Big Dog 2, Kugou
+- **GAC** — Aion Y Plus, Aion V, Aion i60, Aion RT
+- **Deepal** — S05, S07
+- **BYD** — Sealion 05, Qin L
+- **Wuling** — Starlight 730, Starlight 560
+- **MG** — MG4
+- **Denza** — N9
+- **Tank** — 400
+- **Dongfeng** — eπ 007
+- **Xiangwang** — S7
+
+CarLink bor boshqa avtomobil? Sinab ko'ring va ilovadan hisobot yuboring — hal qilamiz.
 
 Bu mustaqil ilova, Xiaomi, Samsung, ICCOA, Android Auto yoki Google-ning rasmiy mahsuloti emas.
 
