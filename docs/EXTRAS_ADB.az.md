@@ -66,12 +66,10 @@ Köməkçi lazım olan Android alətlərini Google-dan özü yükləyir (təxmin
 
 ## Addım 4. Köməkçiyə cavab verin
 
-Köməkçi ingilis, rus və ukrayna dillərində danışır. Aşağıda ingilis dilindəki mətnlər verilib.
-
-1. Dili seçin: **1** (English) və Enter.
-2. Telefonda **«Allow USB debugging?»** (USB sazlamaya icazə verilsin?) çıxır → **«Always allow»** (Həmişə icazə ver) qeyd edin → **«Allow»** (İcazə ver).
-3. Köməkçi «Phone found» (Telefon tapıldı) yazır və menyu göstərir. **1** yazın və Enter.
-4. **«Done ✓»** (Hazırdır) görürsünüz. Kabeli çıxarın — bu qədər.
+1. Dili seçin: **4** (Azərbaycanca) və Enter.
+2. Telefonda **«USB sazlamaya icazə verilsin?»** (Allow USB debugging?) pəncərəsi çıxır → **«Həmişə icazə ver»** (Always allow) qeyd edin → **«İcazə ver»** (Allow).
+3. Köməkçi «Telefon tapıldı» yazır və menyu göstərir. **1** yazın və Enter.
+4. **«Hazırdır ✓»** görürsünüz. Kabeli çıxarın — bu qədər.
 
 ---
 
@@ -87,11 +85,11 @@ Qara ekranı kompütersiz də söndürmək olar: telefonun sürətli parametrlə
 
 | Köməkçi deyir | Nə etməli |
 |---|---|
-| «The phone is not visible» (Telefon görünmür) | Başqa kabel götürün (bəziləri yalnız şarj edir). «USB sazlama»nın yandığını yoxlayın. Telefonda USB üçün «Fayl ötürmə» (File transfer) seçin. |
-| «The phone is not visible» yalnız Windows-da | Windows-a telefonun drayveri lazımdır. Samsung: samsung.com saytından «Samsung USB Driver» quraşdırın. Digərləri adətən özü quraşdırılır — qoşduqdan sonra bir dəqiqə gözləyin. |
+| «Telefon görünmür» | Başqa kabel götürün (bəziləri yalnız şarj edir). «USB sazlama»nın yandığını yoxlayın. Telefonda USB üçün «Fayl ötürmə» (File transfer) seçin. |
+| «Telefon görünmür» yalnız Windows-da | Windows-a telefonun drayveri lazımdır. Samsung: samsung.com saytından «Samsung USB Driver» quraşdırın. Digərləri adətən özü quraşdırılır — qoşduqdan sonra bir dəqiqə gözləyin. |
 | «USB sazlamaya icazə verilsin?» pəncərəsi çıxmır | Kabeli çıxarıb yenidən taxın, telefonun kilidini açın. |
-| «XiaoDroidLink is too old» (XiaoDroidLink köhnədir) | Google Play-də XiaoDroidLink-i yeniləyin və köməkçini yenidən işə salın. |
-| Xiaomi / Redmi / POCO-da «Partly done» (Qismən edildi) | «USB sazlama (Təhlükəsizlik parametrləri)» söndürülüb. Mi hesabına daxil olun, SIM kart taxın, bəndi yandırın (addım 1, bənd 5–6) və yenidən işə salın. |
-| «Did not work» (Alınmadı) | Köməkçi pəncərəsindəki mətni tətbiqdə «Nəsə işləmir? Hesabat göndər» vasitəsilə göndərin. |
+| «XiaoDroidLink köhnədir» | Google Play-də XiaoDroidLink-i yeniləyin və köməkçini yenidən işə salın. |
+| Xiaomi / Redmi / POCO-da «Qismən edildi» | «USB sazlama (Təhlükəsizlik parametrləri)» söndürülüb. Mi hesabına daxil olun, SIM kart taxın, bəndi yandırın (addım 1, bənd 5–6) və yenidən işə salın. |
+| «Alınmadı» | Köməkçi pəncərəsindəki mətni tətbiqdə «Nəsə işləmir? Hesabat göndər» vasitəsilə göndərin. |
 
 İcazələr XiaoDroidLink yeniləndikdən sonra da qalır və yalnız tətbiq silinəndə yox olur.
