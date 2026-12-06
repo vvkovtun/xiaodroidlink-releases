@@ -1,6 +1,6 @@
 # XiaoDroidLink — ошибки на экране и что с ними делать
 
-Языки: [English](TROUBLESHOOTING.md) · [Українська](TROUBLESHOOTING.ua.md) · [Русский](TROUBLESHOOTING.ru.md)
+Языки: [English](TROUBLESHOOTING.md) · [Українська](TROUBLESHOOTING.ua.md) · [Русский](TROUBLESHOOTING.ru.md) · [Azərbaycanca](TROUBLESHOOTING.az.md)
 
 Здесь собраны все сообщения, которые приложение показывает на телефоне и на экране машины, и что делать с каждым. Найдите свой текст поиском по странице (Ctrl+F) или в оглавлении.
 

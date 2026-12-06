@@ -53,8 +53,8 @@ Yandırmaq: Ayarlar → «Avtomobil assistenti sizin dilinizdə». Sükandakı a
 
 ## Ətraflı
 
-İngilis dilində ətraflı təlimat: [User guide](../README.md) · [Bütün imkanlar](../docs/FEATURES.md) · [Vidjetlər](../docs/WIDGETS.md) · [Problemlərin həlli](../docs/TROUBLESHOOTING.md).
+[Bütün imkanlar](../docs/FEATURES.az.md) · [Vidjetlər](../docs/WIDGETS.az.md) · [Problemlərin həlli](../docs/TROUBLESHOOTING.az.md) · İngilis dilində ətraflı təlimat: [User guide](../README.md).
 
-**Kompüter vasitəsilə əlavə funksiyalar** (telefonu kilidlədikdə musiqi dayanmır; yolda telefon ekranı demək olar ki, qara): [köməkçimizlə birdəfəlik quraşdırma (ingiliscə)](../docs/EXTRAS_ADB.md).
+**Kompüter vasitəsilə əlavə funksiyalar** (telefonu kilidlədikdə musiqi dayanmır; yolda telefon ekranı demək olar ki, qara): [köməkçimizlə birdəfəlik quraşdırma](../docs/EXTRAS_ADB.az.md).
 
 Suallar və problemlər: xiaodroidlink@lifestyle.salon

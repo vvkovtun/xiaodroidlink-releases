@@ -1,6 +1,6 @@
 # Home screen widgets
 
-Languages: [English](WIDGETS.md) · [Українська](WIDGETS.ua.md)
+Languages: [English](WIDGETS.md) · [Українська](WIDGETS.ua.md) · [Azərbaycanca](WIDGETS.az.md)
 
 [← User guide](../README.md) · [All features](FEATURES.md)
 
@@ -46,7 +46,7 @@ The map chosen in settings: the built-in OpenStreetMap, or Google Maps, Waze or 
 - the microphone lets you say an address;
 - "Route" opens the route planner on the car display.
 
-The built-in map has the same button strip: "Address", "Route", "Home", "Work", "Where am I" (follow the car again) and "Compass" (north up or direction of travel up). `+` and `−` sit on the map itself. At night the map is dark and street names stay readable. While driving, the car sits below the centre so you see more of the road ahead. After a route is built the map shows all of it for 7 seconds, then zooms in on the car. While following, the zoom changes by itself like in Google Maps: closer in town and before a turn, further out on the highway. `+`/`−` keep your zoom until you tap "Where am I". A few tiles of the road ahead (along the route or the heading) are downloaded in advance.
+The built-in map has the same button strip: "Address", "Route", "Home", "Work", "Where am I" (follow the car again; after you pick a route the map follows the car by itself) and "Compass" (north up or direction of travel up). `+` and `−` sit on the map itself; you can also zoom smoothly by pinching with two fingers. At night the map is dark and street names stay readable. While driving, the car sits below the centre so you see more of the road ahead. After a route is built the map shows all of it for 7 seconds, then zooms in on the car. While following, the zoom changes by itself like in Google Maps: closer in town and before a turn, further out on the highway. `+`/`−` keep your zoom until you tap "Where am I". A few tiles of the road ahead (along the route or the heading) are downloaded in advance.
 The phone keeps the map of places you have already driven (up to 300 MB), so it stays there without a connection. If GPS drops out or is spoofed (jamming), the arrow turns grey and keeps moving at the car's speed: along the route line with turn directions when a route is set, otherwise by heading and the phone's gyroscope for up to 3 minutes. A "GPS lost" note shows at the bottom of the map.
 Option: "Phone map: fill card (crop edges)".
 Only one "live" widget can be on a screen: either the phone map or "Phone screen".
@@ -99,9 +99,9 @@ The phone's voice assistant, such as Google Assistant, Gemini or ChatGPT, in one
 The latest notifications from all phone apps.
 Option: "Notification text".
 
-**Quick actions** (2×1, 3×1, 4×1, 2×2 …)
+**Quick actions** (any width in 1–2 rows, 1–3 wide in 3 rows, 1–2 wide in 4 rows)
 Up to eight buttons: Home, Work, favourite contacts, addresses, map points and apps. Until you change anything, the buttons fill themselves from your addresses, contacts and the "Apps" menu. Build your own set in edit mode, where you can also type an address on the on-screen keyboard.
-**⚡ Request button** sends a request to your own URL (a webhook), so from the car you can open a gate, switch on lights or run an IFTTT applet or a Home Assistant automation. Set the name and the URL (`https://` only) in the phone app: Settings → "⚡ Requests: smart home, IFTTT" → "+ Add request". The button appears in the widget right away. If you remove it, it stays in the "+" list in the car (Edit → Quick actions), and "⚡ Request…" there reminds you where to add a new one. After a tap the car screen shows "done" or why it failed. The URL is stored only on the phone. IFTTT Webhooks need the paid Pro plan.
+**⚡ Request button** sends a request to your own URL (a webhook), so from the car you can open a gate, switch on lights or run an IFTTT applet or a Home Assistant automation. Set the name and the URL (`https://` only) in the phone app: Settings → "⚡ Requests: smart home, IFTTT" → "+ Add request". The button appears in the widget right away; if the widget already has eight buttons, the phone asks which one to replace. Tap a saved request there to edit or delete it. If you remove it, it stays in the "+" list in the car (Edit → Quick actions), and "⚡ Request…" there reminds you where to add a new one. After a tap the car screen shows "done" or why it failed. The URL is stored only on the phone. IFTTT Webhooks need the paid Pro plan.
 
 ### Drive
 

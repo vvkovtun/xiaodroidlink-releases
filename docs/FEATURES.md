@@ -1,6 +1,6 @@
 # XiaoDroidLink features
 
-Languages: [English](FEATURES.md) · [Українська](FEATURES.ua.md)
+Languages: [English](FEATURES.md) · [Українська](FEATURES.ua.md) · [Azərbaycanca](FEATURES.az.md)
 
 [← User guide](../README.md) · [Widgets](WIDGETS.md)
 
@@ -23,7 +23,7 @@ Short demo (13 s) of the home screen, music, messages, assistant and navigation:
 ## Home screen and designs
 
 - A home screen made of widgets: 4 screens, 23 widgets, 5 ready-made layouts. Details are on the [Widgets](WIDGETS.md) page.
-- **Eight designs:** Winter, Bronze, Blue Wave, Neon, Ocean, Sunset, Classic, Retro GT. Each has a day and a night version, with glass over a photo. Pick one in gear → "Design catalog", which shows map, media and drive samples.
+- **Nine designs:** Winter, Bronze, Blue Wave, Neon, Ocean, Sunset, Classic, Retro GT, Modern. Each has a day and a night version, with glass over a photo. Pick one in gear → "Design catalog", which shows map, media and drive samples.
 - **Dashboard theme:** "Auto" (day and night by sunrise and sunset), "Dark" or "Light".
 - **Dock** on the left or at the bottom, your choice. Change its five shortcuts and the player for the "Music" button in gear → "Bottom dock".
 - Languages (15): English, Українська, 中文, Français, Español, Deutsch, Polski, Қазақша, Azərbaycanca, Oʻzbekcha, Тоҷикӣ, ქართული, Հայերեն, Кыргызча. The phone's language is used by default.

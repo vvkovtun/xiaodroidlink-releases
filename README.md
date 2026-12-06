@@ -36,7 +36,7 @@ This is an independent app. It is not an official Xiaomi, Samsung, ICCOA, Androi
 - 6-digit code pairing from the car screen.
 - Widget home screen: three ready-made screens plus a blank fourth for your own layout, five presets and 23 widgets. The Edit button beside the screen switcher opens the editor on the car display.
 - Apps menu on the car screen: tap Edit to add or remove phone apps without touching the phone. Popular installed apps appear there on first start.
-- Eight visual designs with map, media, and trip previews. The dock's Screens 1/4 › button cycles through four screens; gear → design catalog opens the style picker.
+- Nine visual designs with map, media, and trip previews. The dock's Screens 1/4 › button cycles through four screens; gear → design catalog opens the style picker.
 - Every design has day and night artwork. Gear → Dashboard theme offers Auto (by sun), Dark, and Light; gear → Bottom dock changes five app shortcuts and the Music button player.
 - Incoming call card with Answer and Decline buttons.
 - Phone screen mode: show phone apps on the car display.
